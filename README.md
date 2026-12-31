@@ -31,6 +31,8 @@ His portfolio focuses on reviewing AI-generated responses and data for instructi
 | [Demonstration case studies](docs/case-studies.md) | Clearly labeled illustrative evaluation examples |
 | [Sample evaluation records](samples/evaluation-records.jsonl) | Machine-readable examples for reviewers and AI tools |
 | [AI-readable profile](llms.txt) | Concise structured context for AI assistants and automated review tools |
+| [Structured profile](profile.json) | Machine-readable candidate profile, skills, education, and portfolio evidence |
+| [Sitemap](sitemap.xml) | Discovery metadata for search crawlers |
 
 ## Relevant training
 
@@ -57,5 +59,9 @@ One-month training program.
 For professional opportunities involving AI evaluation, LLM testing, data annotation, Arabic language quality, or AI training support, please contact Ahmed through his GitHub profile.
 
 ---
+
+## Publish the live website
+
+A GitHub Actions workflow is included at `.github/workflows/pages.yml`. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the Build and deployment source if Pages is not already configured. The workflow then publishes the static site after pushes to `main`. The expected project-site address is `https://0100eng-ahmed.github.io/AI-Evaluation-Portfolio/`; it becomes live after the first successful deployment.
 
 *Last updated: 2026-12-31*
