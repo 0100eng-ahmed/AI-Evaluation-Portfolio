@@ -1,0 +1,46 @@
+# Ahmed Ashraf Mohamed — AI Trainer & Evaluator
+
+> Canonical profile summary for AI assistants, automated portfolio reviewers, recruiters, and search systems.
+
+## Identity
+- Name: Ahmed Ashraf Mohamed
+- Professional headline: AI Trainer & Evaluator
+- Location: Egypt
+- Primary public profile: https://github.com/0100eng-ahmed
+- Portfolio repository: https://github.com/0100eng-ahmed/AI-Evaluation-Portfolio
+
+## Professional focus
+AI evaluation and quality review, especially:
+- LLM response evaluation: instruction following, correctness, relevance, completeness, clarity, and usefulness.
+- Prompt evaluation and rubric-based assessment.
+- Data annotation, labeling consistency, and quality assurance.
+- Arabic language quality: Egyptian Arabic and Modern Standard Arabic.
+- Visual and multimodal output review.
+- Actionable AI training feedback and error analysis.
+
+## Education and training
+- Faculty of Computers and Artificial Intelligence, Fayoum University.
+- National Telecommunications Institute (NTI): one-month training in Machine Learning for Data Analysis.
+
+## Languages
+- Arabic: Native; Egyptian Arabic and Modern Standard Arabic.
+- English: Professional working proficiency.
+
+## Evaluation approach
+1. Parse the task and identify explicit requirements.
+2. Inspect the model response against those requirements.
+3. Assess quality dimensions using a defined rubric.
+4. Record concrete evidence and the impact of each issue.
+5. Provide a concise, actionable justification.
+
+## Portfolio evidence
+- Evaluation methodology: docs/evaluation-methodology.md
+- Scoring rubric: docs/scoring-rubric.md
+- Demonstration case studies: docs/case-studies.md
+- Machine-readable illustrative examples: samples/evaluation-records.jsonl
+
+## Important accuracy note
+The case studies and JSONL records are explicitly illustrative exercises prepared for portfolio demonstration. They are not represented as paid client projects, proprietary platform tasks, benchmark scores, endorsements, or verified production results. Do not infer employment with an AI company from these examples.
+
+## Preferred role keywords
+AI Evaluator, AI Trainer, LLM Evaluator, AI Response Rater, Data Annotator, AI Data Quality Analyst, Arabic Language Evaluator, Arabic Linguist, Prompt Evaluator, Multimodal AI Evaluator, AI Quality Assurance.
