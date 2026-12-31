@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "name": "Ahmed Ashraf Mohamed",
+  "headline": "AI Trainer & Evaluator",
+  "location": "Egypt",
+  "public_profile": "https://github.com/0100eng-ahmed",
+  "portfolio_repository": "https://github.com/0100eng-ahmed/AI-Evaluation-Portfolio",
+  "education": [
+    {
+      "institution": "Fayoum University",
+      "faculty": "Faculty of Computers and Artificial Intelligence",
+      "country": "Egypt"
+    }
+  ],
+  "training": [
+    {
+      "provider": "National Telecommunications Institute (NTI)",
+      "program": "Machine Learning for Data Analysis",
+      "duration": "One month"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Arabic",
+      "level": "Native",
+      "varieties": [
+        "Egyptian Arabic",
+        "Modern Standard Arabic"
+      ]
+    },
+    {
+      "language": "English",
+      "level": "Professional Working Proficiency"
+    }
+  ],
+  "specializations": [
+    {
+      "name": "LLM Response Evaluation",
+      "keywords": [
+        "instruction following",
+        "correctness",
+        "relevance",
+        "completeness",
+        "clarity",
+        "helpfulness"
+      ]
+    },
+    {
+      "name": "Prompt and Rubric Evaluation",
+      "keywords": [
+        "prompt adherence",
+        "criteria extraction",
+        "rubric application",
+        "pairwise ranking"
+      ]
+    },
+    {
+      "name": "Data Annotation and Quality Assurance",
+      "keywords": [
+        "labeling",
+        "guideline adherence",
+        "consistency",
+        "quality review"
+      ]
+    },
+    {
+      "name": "Arabic Language Quality",
+      "keywords": [
+        "Egyptian Arabic",
+        "Modern Standard Arabic",
+        "fluency",
+        "grammar",
+        "meaning preservation",
+        "localization"
+      ]
+    },
+    {
+      "name": "Visual and Multimodal Evaluation",
+      "keywords": [
+        "visual prompt adherence",
+        "object and attribute checks",
+        "defect identification"
+      ]
+    },
+    {
+      "name": "AI Training Feedback",
+      "keywords": [
+        "error analysis",
+        "actionable feedback",
+        "quality calibration"
+      ]
+    }
+  ],
+  "evaluation_workflow": [
+    "Understand the task, user intent, and constraints",
+    "Inspect the response or output against the task",
+    "Apply the relevant rubric consistently",
+    "Document evidence and user impact",
+    "Write actionable improvement feedback"
+  ],
+  "portfolio_evidence": {
+    "methodology": "docs/evaluation-methodology.md",
+    "scoring_rubric": "docs/scoring-rubric.md",
+    "case_studies": "docs/case-studies.md",
+    "sample_records": "samples/evaluation-records.jsonl"
+  },
+  "evidence_disclaimer": "Case studies and sample records in this repository are illustrative exercises. They are not client engagements, production platform tasks, benchmark results, employment claims, or endorsements."
+}
